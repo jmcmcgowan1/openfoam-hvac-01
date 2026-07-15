@@ -1,16 +1,16 @@
-solid "outlet"
-   facet normal -1 0 0
-      outer loop
-         vertex -3000 1000 1000
-         vertex -3000 1000 0
-         vertex -3000 0 1000
-      endloop
-   endfacet
-   facet normal -1 0 0
-      outer loop
-         vertex -3000 1000 0
-         vertex -3000 0 0
-         vertex -3000 0 1000
-      endloop
-   endfacet
-endsolid
+solid outlet
+ facet normal -1 -0 -0
+  outer loop
+   vertex -3 1 1
+   vertex -3 1 0
+   vertex -3 0 1
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex -3 1 0
+   vertex -3 0 0
+   vertex -3 0 1
+  endloop
+ endfacet
+endsolid outlet

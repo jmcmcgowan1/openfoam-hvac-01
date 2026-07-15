@@ -1,16 +1,16 @@
-solid "inlet"
-   facet normal 0 0 -1
-      outer loop
-         vertex 1016.99995994568 0 -5019.00005340576
-         vertex 17.000000923872 0 -5019.00005340576
-         vertex 1016.99995994568 1000 -5019.00005340576
-      endloop
-   endfacet
-   facet normal 0 0 -1
-      outer loop
-         vertex 17.000000923872 0 -5019.00005340576
-         vertex 17.000000923872 1000 -5019.00005340576
-         vertex 1016.99995994568 1000 -5019.00005340576
-      endloop
-   endfacet
-endsolid
+solid inlet
+ facet normal 0 0 -1
+  outer loop
+   vertex 1.017 0 -5.019
+   vertex 0.017 0 -5.019
+   vertex 1.017 1 -5.019
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex 0.017 0 -5.019
+   vertex 0.017 1 -5.019
+   vertex 1.017 1 -5.019
+  endloop
+ endfacet
+endsolid inlet
